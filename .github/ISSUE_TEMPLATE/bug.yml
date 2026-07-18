@@ -1,0 +1,47 @@
+name: Bug report
+description: Report a reproducible problem in a KikuAI Lab project.
+title: "bug: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include credentials, private data, or vulnerability details. Follow the repository SECURITY policy for security reports.
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: Release, tag, or commit where the problem occurs.
+      placeholder: v1.2.3 or abc1234
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, runtime, browser, deployment mode, and other relevant versions.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Minimal reproduction
+      description: Smallest safe sequence that reproduces the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs or evidence
+      description: Redact secrets and personal data before attaching logs or screenshots.
