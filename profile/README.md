@@ -14,3 +14,12 @@ solo products.
 - [Untwine](https://github.com/KikuAI-Lab/untwine) — diagnosis and safe repair for Articulate XLIFF import failures.
 
 See [kikuai.dev](https://kikuai.dev/) for current product pages and live tools.
+
+## Follow the work
+
+Product notes and new tools: [Telegram](https://t.me/kiku_ai) ·
+[LinkedIn](https://www.linkedin.com/in/kiku-jw/) ·
+[X](https://x.com/kiku_JW) ·
+[YouTube](https://www.youtube.com/@kiku_JW)
+
+Contact: [hi@kikuai.dev](mailto:hi@kikuai.dev)
