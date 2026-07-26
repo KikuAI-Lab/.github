@@ -1,10 +1,14 @@
 # KikuAI Lab
 
-KikuAI Lab builds practical AI infrastructure and developer tools with a focus
-on reliable APIs, reviewable automation, privacy boundaries, and local-first
-solo products.
+KikuAI Lab is Nick's product lab for practical software: AI automation,
+reliable backend systems, native utilities, browser-local workflows, and
+evidence-backed experiments.
 
-## Products
+Current product work is focused on finding the next narrow recurring problem
+with an accessible first user and a result that can be checked before the
+system grows.
+
+## Selected open-source work
 
 - [ReliAPI](https://github.com/KikuAI-Lab/reliapi) — reliability controls for HTTP and LLM workflows.
 - [DocStripper](https://github.com/KikuAI-Lab/DocStripper) — deterministic document cleanup with a browser-local workflow.
@@ -13,13 +17,13 @@ solo products.
 - [ClipStash](https://github.com/KikuAI-Lab/ClipStash) — native local-first clipboard history for macOS.
 - [Untwine](https://github.com/KikuAI-Lab/untwine) — diagnosis and safe repair for Articulate XLIFF import failures.
 
-See [kikuai.dev](https://kikuai.dev/) for current product pages and live tools.
+See [kikuai.dev](https://kikuai.dev/) for selected work, the wider portfolio,
+and working tools. Existing repositories remain available as evidence without
+implying an active roadmap for every project.
 
 ## Follow the work
 
-Product notes and new tools: [Telegram](https://t.me/kiku_ai) ·
-[LinkedIn](https://www.linkedin.com/in/kiku-jw/) ·
-[X](https://x.com/kiku_JW) ·
-[YouTube](https://www.youtube.com/@kiku_JW)
+- Professional work: [LinkedIn](https://www.linkedin.com/in/kiku-jw/)
+- Build notes and conversations in Russian: [Telegram](https://t.me/kiku_ai)
 
 Contact: [hi@kikuai.dev](mailto:hi@kikuai.dev)
