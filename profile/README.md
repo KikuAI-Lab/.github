@@ -4,22 +4,32 @@ KikuAI Lab is Nick's product lab for practical software: AI automation,
 reliable backend systems, native utilities, browser-local workflows, and
 evidence-backed experiments.
 
-Current product work is focused on finding the next narrow recurring problem
-with an accessible first user and a result that can be checked before the
-system grows.
+## Find a project by task
 
-## Selected open-source work
+Start with the result you need. The linked repositories contain setup
+instructions and project-specific limitations.
 
-- [ReliAPI](https://github.com/KikuAI-Lab/reliapi) — reliability controls for HTTP and LLM workflows.
-- [DocStripper](https://github.com/KikuAI-Lab/DocStripper) — deterministic document cleanup with a browser-local workflow.
-- [Masker](https://github.com/KikuAI-Lab/masker) — self-hostable PII redaction for text, JSON, and OpenAI-compatible APIs.
-- [Chart2CSV](https://github.com/KikuAI-Lab/Chart2CSV) — chart image to structured CSV extraction.
-- [ClipStash](https://github.com/KikuAI-Lab/ClipStash) — native local-first clipboard history for macOS.
-- [Untwine](https://github.com/KikuAI-Lab/untwine) — diagnosis and safe repair for Articulate XLIFF import failures.
+| Task | Repository | Scope |
+| --- | --- | --- |
+| Cache HTTP or LLM responses and evaluate budget guardrails | [ReliAPI](https://github.com/KikuAI-Lab/reliapi) | Beta self-hosted proxy; Redis-backed caching and non-streaming LLM idempotency. Retry and circuit-breaker code remains experimental. |
+| Clean noise from text documents | [DocStripper](https://github.com/KikuAI-Lab/DocStripper) | Document-cleaning tools with a browser-local file workflow and a Python CLI. |
+| Redact personally identifiable information before downstream processing | [Masker](https://github.com/KikuAI-Lab/masker) | Self-hostable PII redaction for text, JSON, and OpenAI-compatible APIs. |
+| Extract structured data from chart images | [Chart2CSV](https://github.com/KikuAI-Lab/Chart2CSV) | Chart-image-to-CSV extraction. |
+| Search and reuse clipboard history on a Mac | [ClipStash](https://github.com/kiku-jw/ClipStash) | Native local-first macOS clipboard utility; source is maintained in Nick's personal repository. |
+| Diagnose Articulate XLIFF import failures | [Untwine](https://github.com/KikuAI-Lab/untwine) | Diagnosis and safe repair for supported XLIFF workflows. |
+| Create a first-pass transcript and rough SRT/VTT subtitles | [Long Video Transcriber](https://github.com/KikuAI-Lab/long-video-transcriber) | Browser-local experiment; long-file stability and subtitle quality remain benchmark gates. |
+
+## Before using a project
+
+Check the repository's license, supported inputs, release status, and privacy
+boundary. Public source availability alone is not a blanket permission to reuse
+all code, assets, or third-party models. A browser-local workflow may still
+request model downloads or other page resources; follow each project's own
+privacy documentation.
 
 See [kikuai.dev](https://kikuai.dev/) for selected work, the wider portfolio,
 and working tools. Existing repositories remain available as evidence without
-implying an active roadmap for every project.
+implying an active roadmap or support commitment for every project.
 
 ## Follow the work
 
